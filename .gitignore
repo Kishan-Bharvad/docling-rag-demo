@@ -9,3 +9,8 @@ __pycache__/
 
 # Generated local files
 *.py[cod]
+
+# Local credentials and backups
+.env.*
+!.env.example
+.local-backups/
